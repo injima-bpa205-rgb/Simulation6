@@ -1,0 +1,12 @@
+﻿@using WebApplication8.Areas.Admin.ViewModels.Position
+@model CreatePositionVM
+<div>
+    <form asp-controller="Position" asp-action="Create" method="post">
+        <div class="form-group">
+            <label for="exampleInputPassword1">Name</label>
+            <input type="text" asp-for="Name" class="form-control" id="exampleInputPassword1" placeholder="Name">
+            <span asp-validation-for="Name"></span>
+        </div>
+        <button type="submit" class="btn btn-primary">Submit</button>
+    </form>
+</div>
